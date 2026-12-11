@@ -1,0 +1,29 @@
+﻿# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# Large datasets
+/data/service_entities_transactions_listing_2026-10-26_15-45-12_0001.csv
+/data/processed/opsvision_cleaned.csv
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,146 @@
+service_entity,year,application_count,median_days
+Building Application - Water,2018,2313,150.0
+Building Application - Water,2019,2362,92.0
+Building Application - Water,2020,2188,83.0
+Building Application - Water,2021,2542,72.0
+Building Application - Water,2022,3236,86.0
+Building Application - Water,2023,6079,59.0
+Building Application - Water,2024,5407,90.0
+Building Application - Water,2025,5023,68.0
+Building NOC - Electricity,2018,2563,148.0
+Building NOC - Electricity,2019,3001,71.0
+Building NOC - Electricity,2020,3310,41.0
+Building NOC - Electricity,2021,4186,23.0
+Building NOC - Electricity,2022,5307,27.0
+Building NOC - Electricity,2023,8593,35.0
+Building NOC - Electricity,2024,7836,49.0
+Building NOC - Electricity,2025,7853,39.0
+Building NOC – Water,2018,2312,150.0
+Building NOC – Water,2019,2362,92.0
+Building NOC – Water,2020,2188,83.0
+Building NOC – Water,2021,2542,72.0
+Building NOC – Water,2022,3236,86.0
+Building NOC – Water,2023,6075,59.0
+Building NOC – Water,2024,5407,90.0
+Building NOC – Water,2025,5022,68.0
+DEWA NOC for Demolition,2023,303,8.0
+DEWA NOC for Demolition,2024,284,10.0
+DEWA NOC for Demolition,2025,536,7.0
+Demarcation,2018,2106,4.0
+Demarcation,2019,1527,4.0
+Demarcation,2020,1604,4.0
+Demarcation,2021,2051,4.0
+Demarcation,2022,2606,4.0
+Demarcation,2023,5055,4.0
+Demarcation,2024,4877,4.0
+Demarcation,2025,4633,4.0
+Dubai Civil Defense,2014,1307,39.0
+Dubai Civil Defense,2015,2070,49.0
+Dubai Civil Defense,2016,5708,34.0
+Dubai Civil Defense,2017,8042,17.0
+Dubai Civil Defense,2018,6549,10.0
+Dubai Civil Defense,2019,3439,21.0
+Dubai Civil Defense,2020,2647,12.0
+Dubai Civil Defense,2021,2877,11.0
+Dubai Civil Defense,2022,3763,13.0
+Dubai Civil Defense,2023,3524,21.0
+Dubai Civil Defense,2024,4148,28.0
+Dubai Civil Defense,2025,5585,19.0
+Electricity Preliminary NOC,2011,492,11.0
+Electricity Preliminary NOC,2012,2238,12.0
+Electricity Preliminary NOC,2013,2780,15.0
+Electricity Preliminary NOC,2014,2966,22.0
+Electricity Preliminary NOC,2015,3413,19.0
+Electricity Preliminary NOC,2016,4277,21.0
+Electricity Preliminary NOC,2017,5796,57.0
+Electricity Preliminary NOC,2018,601,42.0
+Electricity Preliminary NOC,2019,148,6.0
+Electricity Preliminary NOC,2021,111,4.0
+Electricity Preliminary NOC,2022,143,6.0
+Electricity Preliminary NOC,2023,195,7.0
+Electricity Preliminary NOC,2024,237,12.0
+Electricity Preliminary NOC,2025,261,12.0
+Landline Connection,2014,469,22.0
+Landline Connection,2015,882,21.0
+Landline Connection,2016,1481,23.0
+Landline Connection,2017,1740,123.0
+Landline Connection,2018,814,151.0
+Landline Connection,2019,614,83.0
+Landline Connection,2020,108,71.5
+ROW RTA-Temporary Access/Fence/ Project Board,2018,3665,103.0
+ROW RTA-Temporary Access/Fence/ Project Board,2019,2678,74.0
+ROW RTA-Temporary Access/Fence/ Project Board,2020,2317,76.0
+ROW RTA-Temporary Access/Fence/ Project Board,2021,2555,73.0
+ROW RTA-Temporary Access/Fence/ Project Board,2022,3265,87.0
+ROW RTA-Temporary Access/Fence/ Project Board,2023,6177,59.0
+ROW RTA-Temporary Access/Fence/ Project Board,2024,5437,89.0
+ROW RTA-Temporary Access/Fence/ Project Board,2025,5059,64.0
+RTA Infrastructure Information NOC,2020,251,4.0
+RTA Infrastructure Information NOC,2021,864,4.0
+RTA Infrastructure Information NOC,2022,1063,4.0
+RTA Infrastructure Information NOC,2023,1295,6.0
+RTA Infrastructure Information NOC,2024,1566,7.0
+RTA Infrastructure Information NOC,2025,2299,6.0
+"RTA – Balconies, Building Projections and Terraces in ROW",2023,348,16.0
+"RTA – Balconies, Building Projections and Terraces in ROW",2024,715,13.0
+"RTA – Balconies, Building Projections and Terraces in ROW",2025,961,12.0
+RTA-Gate Level,2018,2183,1.0
+RTA-Gate Level,2019,1706,1.0
+RTA-Gate Level,2020,1873,1.0
+RTA-Gate Level,2021,1952,1.0
+RTA-Gate Level,2022,2893,1.0
+RTA-Gate Level,2023,4780,2.0
+RTA-Gate Level,2024,4366,3.0
+RTA-Gate Level,2025,3914,3.0
+RTA-Shoring and Access/External Paving Works,2018,4046,91.0
+RTA-Shoring and Access/External Paving Works,2019,3345,58.0
+RTA-Shoring and Access/External Paving Works,2020,2852,56.0
+RTA-Shoring and Access/External Paving Works,2021,2981,59.0
+RTA-Shoring and Access/External Paving Works,2022,3649,77.0
+RTA-Shoring and Access/External Paving Works,2023,6680,56.0
+RTA-Shoring and Access/External Paving Works,2024,5874,82.0
+RTA-Shoring and Access/External Paving Works,2025,5558,58.0
+Swimming Pool,2011,193,10.0
+Swimming Pool,2012,702,10.0
+Swimming Pool,2013,800,11.0
+Swimming Pool,2014,1141,10.0
+Swimming Pool,2015,1470,8.0
+Swimming Pool,2016,1422,6.0
+Swimming Pool,2017,1665,7.0
+Swimming Pool,2018,1138,7.0
+Swimming Pool,2019,921,7.0
+Swimming Pool,2020,805,7.0
+Swimming Pool,2021,1016,8.0
+Swimming Pool,2022,221,6.0
+Telecommunication,2011,475,11.0
+Telecommunication,2012,2551,12.0
+Telecommunication,2013,3195,15.0
+Telecommunication,2014,3618,21.0
+Telecommunication,2015,4021,21.0
+Telecommunication,2016,5830,26.0
+Telecommunication,2017,7216,59.0
+Telecommunication,2018,3366,102.0
+Telecommunication,2019,2537,72.0
+Telecommunication,2020,2409,63.0
+Telecommunication,2021,2792,56.0
+Telecommunication,2022,3844,62.0
+Telecommunication,2023,7008,49.0
+Telecommunication,2024,6455,63.0
+Telecommunication,2025,5949,54.0
+Telecommunication(DU),2022,225,7.0
+Telecommunication(DU),2023,424,6.0
+Telecommunication(DU),2024,541,6.0
+Telecommunication(DU),2025,691,6.0
+Water Preliminary NOC,2011,382,11.0
+Water Preliminary NOC,2012,1376,13.0
+Water Preliminary NOC,2013,2094,17.0
+Water Preliminary NOC,2014,2723,22.0
+Water Preliminary NOC,2015,3177,21.0
+Water Preliminary NOC,2016,3967,21.0
+Water Preliminary NOC,2017,5531,60.0
+Water Preliminary NOC,2018,608,49.0
+Water Preliminary NOC,2019,114,6.0
+Water Preliminary NOC,2022,120,7.0
+Water Preliminary NOC,2023,160,7.0
+Water Preliminary NOC,2024,200,13.0
+Water Preliminary NOC,2025,233,14.0
